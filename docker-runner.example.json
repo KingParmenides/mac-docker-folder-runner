@@ -1,0 +1,10 @@
+{
+  "image": "alpine:latest",
+  "mountPath": "/workspace",
+  "dockerArguments": [],
+  "containerCommand": [
+    "sh",
+    "-c",
+    "echo 'Mounted folder:'; ls -la /workspace; echo; echo 'Container finished.'"
+  ]
+}
